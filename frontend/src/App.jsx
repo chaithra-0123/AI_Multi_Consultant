@@ -3,8 +3,7 @@ import React, { useEffect, useRef, useState } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API = "http://localhost:5000/api";
-
+const API = "https://ai-multi-consultant.onrender.com/api";
 const consultants = [
   { id: "finance", name: "Financial Consultant", icon: "💰", color: "finance", description: "Budgeting, saving and personal finance", welcome: "How can I help you manage your money?" },
   { id: "nutrition", name: "Nutrition Consultant", icon: "🥗", color: "nutrition", description: "Healthy eating and nutrition guidance", welcome: "Let's talk about your nutrition and healthy habits." },
